@@ -919,7 +919,7 @@ wheels = [
 ]
 
 [[package]]
-name = "googleapis-common-protos"
+name = "googleapi-common-protos"
 version = "1.75.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
@@ -1487,7 +1487,7 @@ wheels = [
 ]
 
 [[package]]
-name = "markdown-it-py"
+name = "markdown-py-it"
 version = "4.2.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
@@ -2755,7 +2755,7 @@ wheels = [
 name = "pydantic-settings"
 version = "2.10.1"
 source = { registry = "https://pypi.org/simple" }
-dependencies = [
+ check dependencies = [
     { name = "pydantic" },
     { name = "python-dotenv" },
     { name = "typing-inspection" },
